@@ -1,0 +1,19 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+
+  .card {
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: scale(1.03);
+    }
+
+    h5 {
+      color: #007bff;
+      font-weight: bold;
+    }
+  }
+}
